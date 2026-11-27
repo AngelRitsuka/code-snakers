@@ -1,1 +1,69 @@
-(function(){const c=window.CODE_SNAKERS_CONFIG||{};const digits=(c.whatsappNumber||"").replace(/\\D/g,"");const w=document.getElementById("whatsappLink");if(w)w.href="https://wa.me/"+digits+"?text="+encodeURIComponent(c.whatsappMessage||"Olá! Gostaria de saber mais sobre a Code Snakers.");const box=document.getElementById("calendar"),link=document.getElementById("calendarLink");if(c.calendarBookingUrl){link.href=c.calendarBookingUrl;box.innerHTML='<iframe title="Agenda de horários Code Snakers" src="'+c.calendarBookingUrl+'" loading="lazy"></iframe>';}else{link.addEventListener("click",e=>{e.preventDefault();alert("Configure calendarBookingUrl no arquivo config.js com o link da sua Agenda de horários do Google Calendar.");});}const y=document.getElementById("youtubeLink");if(c.youtubeUrl)y.href=c.youtubeUrl;else y.addEventListener("click",e=>{e.preventDefault();alert("Adicione o link do seu canal ou playlist no arquivo config.js.");});document.getElementById("year").textContent=new Date().getFullYear();const b=document.getElementById("menuBtn"),n=document.getElementById("nav");b.addEventListener("click",()=>{n.classList.toggle("open");b.textContent=n.classList.contains("open")?"×":"☰";});n.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>n.classList.remove("open")));})();
+
+(function () {
+  const config = window.CODE_SNAKERS_CONFIG || {};
+
+  // WhatsApp
+  const whatsapp = document.getElementById("whatsappLink");
+  const phone = (config.whatsappNumber || "").replace(/\D/g, "");
+
+  if (whatsapp && phone) {
+    whatsapp.href =
+      "https://wa.me/" + phone +
+      "?text=" + encodeURIComponent(
+        config.whatsappMessage || "Olá! Gostaria de conhecer a Code Snakers."
+      );
+    whatsapp.target = "_blank";
+  }
+
+  // Google Calendar
+  const calendarLink = document.getElementById("calendarLink");
+
+  if (calendarLink && config.calendarBookingUrl) {
+    calendarLink.href = config.calendarBookingUrl;
+    calendarLink.target = "_blank";
+    calendarLink.rel = "noopener";
+    calendarLink.textContent = "Escolher dia e horário ↗";
+
+    const description = document.querySelector("#calendar .placeholder p");
+
+    if (description) {
+      description.textContent =
+        "Consulte os horários disponíveis e reserve sua aula diretamente pela agenda da Code Snakers.";
+    }
+  }
+
+  // YouTube
+  const youtubeLink = document.getElementById("youtubeLink");
+
+  if (youtubeLink && config.youtubeUrl) {
+    youtubeLink.href = config.youtubeUrl;
+    youtubeLink.target = "_blank";
+    youtubeLink.rel = "noopener";
+  }
+
+  // Ano do rodapé
+  const year = document.getElementById("year");
+
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
+
+  // Menu mobile
+  const menuButton = document.getElementById("menuBtn");
+  const navigation = document.getElementById("nav");
+
+  if (menuButton && navigation) {
+    menuButton.addEventListener("click", function () {
+      navigation.classList.toggle("open");
+      menuButton.textContent =
+        navigation.classList.contains("open") ? "×" : "☰";
+    });
+
+    navigation.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navigation.classList.remove("open");
+        menuButton.textContent = "☰";
+      });
+    });
+  }
+})();
