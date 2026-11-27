@@ -8,7 +8,7 @@ window.CODE_SNAKERS_CONFIG = {
     "Olá! Conheci a Code Snakers pelo site e gostaria de saber mais sobre as aulas.",
 
   // Google Calendar: agendamento de aulas
-  calendarBookingUrl: "https://calendar.app.google/VYuuLGTC E4BJSAPJA",
+  calendarBookingUrl: "https://calendar.app.google/VYuuLGTCE4BJSAPJA",
 
   // Canal do YouTube
   youtubeUrl:
