@@ -1,744 +1,92 @@
 
 /* =========================================
-   CODE SNAKERS | ESTILOS GERAIS
+   IDIOMAS: BOTÕES REDONDOS COM MASCOTES
 ========================================= */
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 85px;
-}
-
-body {
-    margin: 0;
-    background: #fffaff;
-    color: #32194d;
-    font-family: Nunito, Arial, sans-serif;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.wrap {
-    width: min(1120px, 90%);
-    margin: auto;
-}
-
-label {
-    font-size: 11px;
-    letter-spacing: 1.5px;
-    color: #8c55b5;
-    font-weight: 900;
-}
-
-/* =========================================
-   CABEÇALHO E MENU
-========================================= */
-
-header {
-    height: 76px;
-    padding: 0 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: #fffaff;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    box-shadow: 0 4px 20px #43206f12;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #43206f;
-}
-
-.brand span {
-    font-size: 34px;
-}
-
-.brand b {
-    font-size: 20px;
-}
-
-.brand small {
-    display: block;
-    font-size: 8px;
-    letter-spacing: 1px;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-    font-size: 13px;
-    font-weight: 800;
-}
-
-.pill,
-.btn {
-    background: linear-gradient(110deg, #f04c9a, #c52f90);
-    color: white;
-    padding: 13px 19px;
-    border-radius: 30px;
-    font-weight: 900;
-    display: inline-block;
-    border: 0;
-}
-
-#menuBtn {
-    display: none;
-}
-
-/* =========================================
-   PÁGINA INICIAL
-========================================= */
-
-.hero {
-    display: grid;
-    grid-template-columns: 1fr 1.1fr;
-    align-items: center;
-    gap: 25px;
-    padding: 55px 0;
-}
-
-.hero h1 {
-    font-size: clamp(42px, 5vw, 65px);
-    line-height: 1.02;
-    color: #43206f;
-    margin: 12px 0;
-}
-
-.hero h1 em {
-    color: #ed4b9a;
-    font-style: normal;
-}
-
-.hero p {
-    color: #756187;
-    line-height: 1.65;
-}
-
-.hero .btn {
-    margin: 12px 12px 0 0;
-}
-
-.secondary {
-    display: inline-block;
-    color: #633990;
-    font-weight: 900;
-    padding: 13px 5px;
-}
-
-.note {
-    font-size: 13px;
-}
-
-.art img {
-    width: 100%;
-    border-radius: 28px;
-    display: block;
-    box-shadow: 0 20px 45px #43206f20;
-}
-
-/* =========================================
-   DIFERENCIAIS
-========================================= */
-
-.benefits,
-.grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
-}
-
-.benefits article,
-.grid article,
-.languages a {
-    background: white;
-    border: 1px solid #eadcf8;
-    border-radius: 18px;
-    padding: 20px;
-    text-align: center;
-    box-shadow: 0 8px 25px #4b26730a;
-}
-
-.benefits article {
-    font-size: 27px;
-}
-
-.benefits b,
-.benefits small,
-.grid b,
-.grid small,
-.languages b,
-.languages small {
-    display: block;
-}
-
-.benefits b,
-.grid b,
-.languages b {
-    font-size: 15px;
-    color: #43206f;
-    margin-top: 7px;
-}
-
-.benefits small,
-.grid small,
-.languages small {
-    font-size: 12px;
-    color: #79668b;
-    margin-top: 4px;
-}
-
-/* =========================================
-   SEÇÃO DE IDIOMAS
-========================================= */
-
-.section {
-    padding: 70px 0;
-}
-
-.section h2,
-.about h2,
-.booking h2,
-.contact h2 {
-    font-size: clamp(30px, 4vw, 42px);
-    color: #43206f;
-    margin: 8px 0;
-}
-
-.section > p {
-    color: #79668b;
-}
-
-/* Grade dos cartões */
 
 .languages {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin-top: 25px;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+    align-items: start;
 }
-
-/* Cartões individuais */
 
 .languages a.language-card {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: center;
     text-align: center;
-    padding: 18px 16px 20px;
-    min-height: 230px;
-    font-size: 16px;
-    transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease,
-        border-color 0.2s ease;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    min-height: auto;
+    transition: transform 0.2s ease;
 }
 
-/* Efeito ao passar o mouse */
+.language-mascot {
+    width: 92px;
+    height: 92px;
+    object-fit: contain;
+    border-radius: 50%;
+    padding: 7px;
+    background: linear-gradient(145deg, #f3e5ff, #ffe8f4);
+    border: 2px solid #ead5fa;
+    box-shadow: 0 5px 15px #43206f12;
+    margin: 0 auto 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
 
 .languages a.language-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 28px #4b267318;
-    border-color: #d9b8f4;
+    background: transparent;
+    box-shadow: none;
 }
 
-/* Imagens dos mascotes */
-
-.language-mascot {
-    display: block;
-    width: 100%;
-    max-width: 150px;
-    height: 120px;
-    object-fit: contain;
-    margin: 0 auto 10px;
+.languages a.language-card:hover .language-mascot {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px #43206f25;
+    border-color: #e9a9d5;
 }
-
-/* Nome dos idiomas */
 
 .languages a.language-card b {
-    font-size: 16px;
+    font-size: 12px;
     color: #43206f;
-    margin-top: 0;
+    margin: 0;
 }
-
-/* Descrição dos idiomas */
 
 .languages a.language-card small {
-    font-size: 12px;
-    line-height: 1.4;
-    color: #79668b;
-    max-width: 240px;
+    display: none;
 }
 
-/* =========================================
-   SEÇÃO DE TECNOLOGIA
-========================================= */
-
-.tech {
-    background: linear-gradient(130deg, #f2e8ff, #fff0f8);
-}
-
-.tech .grid {
-    grid-template-columns: repeat(3, 1fr);
-    margin-top: 25px;
-}
-
-.tech article {
-    text-align: left;
-    font-size: 28px;
-}
-
-/* =========================================
-   SOBRE A CODE SNAKERS
-========================================= */
-
-.about {
-    display: grid;
-    grid-template-columns: 160px 1fr;
-    gap: 30px;
-    align-items: center;
-}
-
-.about p {
-    color: #79668b;
-    line-height: 1.65;
-}
-
-.about a {
-    font-weight: 900;
-    color: #ed4b9a;
-}
-
-.snake {
-    font-size: 95px;
-    text-align: center;
-    background: #f0e4ff;
-    border-radius: 50%;
-    width: 150px;
-    height: 150px;
-    display: grid;
-    place-items: center;
-}
-
-/* =========================================
-   AGENDAMENTO
-========================================= */
-
-.booking {
-    background: linear-gradient(130deg, #43206f, #7142a3);
-    color: white;
-    padding: 70px 0;
-}
-
-.bookinggrid {
-    display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 35px;
-    align-items: center;
-}
-
-.booking label {
-    color: #ffc4e1;
-}
-
-.booking h2 {
-    color: white;
-    font-size: 45px;
-}
-
-.booking p {
-    color: #eee3ff;
-    line-height: 1.7;
-}
-
-.booking .snake {
-    background: transparent;
-    width: auto;
-    height: auto;
-}
-
-.panel {
-    background: #fffaff;
-    color: #32194d;
-    border-radius: 22px;
-    padding: 22px;
-}
-
-.panel h3 {
-    color: #43206f;
-}
-
-.panel small {
-    color: #79668b;
-}
-
-.placeholder {
-    min-height: 260px;
-    border: 1px dashed #cbb6e8;
-    border-radius: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-}
-
-.placeholder p {
-    color: #79668b;
-    font-size: 13px;
-    max-width: 370px;
-}
-
-.cal {
-    background: #4285f4;
-    color: white;
-    border-radius: 8px;
-    padding: 9px 14px;
-    font-size: 24px;
-}
-
-.panel iframe {
-    width: 100%;
-    height: 570px;
-    border: 0;
-}
-
-/* =========================================
-   CURSOS E WEBINARS
-========================================= */
-
-.webinar {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 20px;
-    background: #f2e8ff;
-    border-radius: 18px;
-    margin: 25px 0;
-}
-
-.webinar > span {
-    background: #43206f;
-    color: white;
-    border-radius: 15px;
-    padding: 15px;
-    font-size: 22px;
-}
-
-.webinar div {
-    flex: 1;
-}
-
-.webinar p {
-    font-size: 13px;
-    color: #79668b;
-    margin: 4px 0;
-}
-
-.locked {
-    grid-template-columns: repeat(3, 1fr);
-}
-
-.locked article {
-    text-align: left;
-}
-
-.locked small {
-    color: #ed4b9a;
-}
-
-/* =========================================
-   CONTATO
-========================================= */
-
-.contact {
-    display: grid;
-    grid-template-columns: 70px 1fr auto;
-    align-items: center;
-    gap: 20px;
-    background: linear-gradient(110deg, #f0e4ff, #ffeaf4);
-    padding: 25px;
-    border-radius: 24px;
-    margin-bottom: 65px;
-}
-
-.contact > div:first-child {
-    font-size: 55px;
-}
-
-.contact p {
-    color: #79668b;
-}
-
-.whats {
-    background: #18b96b;
-    color: white;
-    border-radius: 30px;
-    padding: 15px 20px;
-    font-weight: 900;
-    white-space: nowrap;
-}
-
-/* =========================================
-   RODAPÉ
-========================================= */
-
-footer {
-    text-align: center;
-    background: #321451;
-    color: white;
-    padding: 35px 15px;
-}
-
-footer p {
-    color: #dbc9ef;
-    font-size: 13px;
-}
-
-footer small {
-    display: block;
-    margin-top: 20px;
-    color: #c9b3e0;
-}
-
-/* =========================================
-   TABLETS
-========================================= */
-
+/* Tablet */
 @media (max-width: 800px) {
-
-    nav {
-        gap: 10px;
-        font-size: 11px;
-    }
-
-    .hero h1 {
-        font-size: 48px;
-    }
-}
-
-/* =========================================
-   CELULARES
-========================================= */
-
-@media (max-width: 650px) {
-
-    header {
-        height: 66px;
-    }
-
-    .brand span {
-        font-size: 29px;
-    }
-
-    #menuBtn {
-        display: block;
-        border: 0;
-        background: #efe5ff;
-        color: #43206f;
-        border-radius: 10px;
-        padding: 8px 12px;
-        font-size: 21px;
-    }
-
-    nav {
-        display: none;
-        position: absolute;
-        top: 66px;
-        left: 0;
-        right: 0;
-        background: white;
-        padding: 15px 5%;
-        flex-direction: column;
-        align-items: stretch;
-        box-shadow: 0 10px 20px #43206f18;
-    }
-
-    nav.open {
-        display: flex;
-    }
-
-    nav a {
-        padding: 10px;
-    }
-
-    .hero {
-        display: flex;
-        flex-direction: column;
-        padding: 38px 0;
-    }
-
-    .hero h1 {
-        font-size: 43px;
-    }
-
-    .benefits {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .benefits article {
-        padding: 14px 7px;
-        font-size: 23px;
-    }
-
-    .benefits b {
-        font-size: 13px;
-    }
-
-    .benefits small {
-        font-size: 10px;
-    }
-
-    .section {
-        padding: 48px 0;
-    }
-
-    /* Idiomas no celular */
-
     .languages {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-    }
-
-    .languages a.language-card {
-        min-height: 205px;
-        padding: 14px 10px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px 12px;
     }
 
     .language-mascot {
-        max-width: 125px;
-        height: 105px;
+        width: 82px;
+        height: 82px;
+    }
+}
+
+/* Celular */
+@media (max-width: 650px) {
+    .languages {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px 8px;
+    }
+
+    .language-mascot {
+        width: 68px;
+        height: 68px;
+        padding: 5px;
     }
 
     .languages a.language-card b {
-        font-size: 14px;
-    }
-
-    .languages a.language-card small {
         font-size: 11px;
-    }
-
-    /* Tecnologia */
-
-    .tech .grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-    }
-
-    .tech article {
-        font-size: 23px;
-        padding: 14px;
-    }
-
-    .tech article b {
-        font-size: 13px;
-    }
-
-    .tech article small {
-        font-size: 10px;
-    }
-
-    /* Sobre */
-
-    .about {
-        grid-template-columns: 75px 1fr;
-        gap: 15px;
-    }
-
-    .about .snake {
-        width: 75px;
-        height: 75px;
-        font-size: 48px;
-    }
-
-    .about h2 {
-        font-size: 27px;
-    }
-
-    /* Agendamento */
-
-    .booking {
-        padding: 48px 0;
-    }
-
-    .bookinggrid {
-        grid-template-columns: 1fr;
-    }
-
-    .booking h2 {
-        font-size: 38px;
-    }
-
-    .booking .snake {
-        display: none;
-    }
-
-    .panel {
-        padding: 14px;
-    }
-
-    .panel iframe {
-        height: 650px;
-    }
-
-    /* Webinars */
-
-    .webinar {
-        flex-wrap: wrap;
-    }
-
-    .webinar div {
-        min-width: 170px;
-    }
-
-    .webinar .secondary {
-        width: 100%;
-    }
-
-    .locked {
-        grid-template-columns: 1fr;
-    }
-
-    .locked article {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-    }
-
-    /* Contato */
-
-    .contact {
-        grid-template-columns: 50px 1fr;
-        padding: 17px;
-        gap: 10px;
-    }
-
-    .contact > div:first-child {
-        font-size: 42px;
-    }
-
-    .contact h2 {
-        font-size: 26px;
-    }
-
-    .contact p {
-        font-size: 12px;
-    }
-
-    .whats {
-        grid-column: 1 / 3;
-        text-align: center;
     }
 }
