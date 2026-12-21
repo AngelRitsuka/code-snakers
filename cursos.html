@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        
+<meta
+    name="description"
+    content="Code Snakers: aulas individuais de idiomas, Libras e tecnologia."
+    >
+
+    <title>Cursos | Code Snakers</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tema.css">
+</head>
+<body>
+<header>
+
+        <a class="brand" href="index.html#inicio">
+            <span>🐍</span>
+
+            <b>
+                Code Snakers
+                <small>IDIOMAS • TECNOLOGIA • VOCÊ</small>
+            </b>
+        </a>
+
+        <button id="menuBtn" aria-label="Abrir menu">
+            ☰
+        </button>
+
+        <nav id="nav">
+            <a href="index.html#inicio">Início</a>
+            <a href="index.html#idiomas">Idiomas</a>
+            <a href="index.html#tech">Tecnologia</a>
+            <a href="cursos.html">Cursos e webinars</a>
+            <a href="index.html#metodologia">Como funciona</a>
+            <a href="index.html#valores">Valores</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a class="pill" href="index.html#agendar">Agendar aula</a>
+        </nav>
+
+    </header>
+<main>
+<section class="hero"><div><h1>Sua próxima habilidade começa agora!</h1><p>Escolha seu curso, aprenda no seu ritmo e evolua com a turma da Code Snakers.</p></div></section>
+<section class="wrap section"><div class="cursos-grid">
+<article class="price-card"><img class="curso-img" src="assets/coreano.png" alt=""><b>Coreano para iniciantes</b><small>Primeiros passos com o Hangul e a conversação.</small><a class="btn" data-curso="coreano" target="_blank" rel="noopener">Colar link aqui</a></article>
+<article class="price-card"><img class="curso-img" src="assets/ingles.png" alt=""><b>Inglês para o dia a dia</b><small>Inglês para situações comuns do cotidiano.</small><a class="btn" data-curso="ingles" target="_blank" rel="noopener">Colar link aqui</a></article>
+<article class="price-card"><img class="curso-img" src="assets/snake.png" alt=""><b>Python do zero</b><small>Comece a programar mesmo sem experiência.</small><a class="btn" data-curso="python" target="_blank" rel="noopener">Colar link aqui</a></article>
+</div></section>
+</main>
+<script>
+// Cole o link da Kiwify de cada curso entre as aspas
+const LINKS = {
+  coreano: "colar link aqui",
+  ingles: "colar link aqui",
+  python: "colar link aqui",
+};
+document.querySelectorAll("[data-curso]").forEach(a => {
+  const url = LINKS[a.dataset.curso];
+  if (url.startsWith("https://")) { a.href = url; a.textContent = "Comprar na Kiwify"; }
+});
+</script>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
