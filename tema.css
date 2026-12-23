@@ -57,3 +57,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .lang-item{width:150px}
 .porque h2{text-align:center;margin-bottom:20px}
 .cursos-grid+.cursos-grid{margin-top:16px}
+
+/* E-book */
+.ebook{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:center}
+.ebook img{width:230px;border-radius:10px;box-shadow:0 14px 34px #170b3340}
+.ebook>div{flex:1;min-width:240px;max-width:460px}
